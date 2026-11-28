@@ -456,7 +456,7 @@ const EditProfile = () => {
         >
             {/* PROFILE PHOTO */}
             <Card className="overflow-hidden border-border/60 bg-card/80 shadow-sm backdrop-blur">
-                <div className="h-1 w-full bg-gradient-to-r from-primary via-primary/70 to-accent" />
+                <div className="h-1 w-full bg-linear-to-r from-primary via-primary/70 to-accent" />
 
                 <CardContent className="p-5 sm:p-6">
                     <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
@@ -475,7 +475,7 @@ const EditProfile = () => {
                                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                                     />
                                 ) : (
-                                    <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-primary to-primary/70 text-2xl font-bold text-primary-foreground">
+                                    <div className="flex h-full w-full items-center justify-center bg-linear-to-br from-primary to-primary/70 text-2xl font-bold text-primary-foreground">
                                         {initials}
                                     </div>
                                 )}
@@ -574,7 +574,7 @@ const EditProfile = () => {
 
             {/* PERSONAL INFORMATION */}
             <Card className="overflow-hidden border-border/60 bg-card/80 shadow-sm backdrop-blur">
-                <CardHeader className="border-b border-border/50 bg-gradient-to-r from-primary/5 via-background to-accent/5">
+                <CardHeader className="border-b border-border/50 bg-linear-to-r from-primary/5 via-background to-accent/5">
                     <CardTitle className="flex items-center gap-3">
                         <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
                             <User className="h-5 w-5" />
@@ -749,7 +749,7 @@ const EditProfile = () => {
 
             {/* LOCATION */}
             <Card className="overflow-hidden border-border/60 bg-card/80 shadow-sm backdrop-blur">
-                <CardHeader className="border-b border-border/50 bg-gradient-to-r from-primary/5 via-background to-accent/5">
+                <CardHeader className="border-b border-border/50 bg-linear-to-r from-primary/5 via-background to-accent/5">
                     <CardTitle className="flex items-center gap-3">
                         <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
                             <Globe2 className="h-5 w-5" />
@@ -820,7 +820,7 @@ const EditProfile = () => {
 
             {/* HEALTH */}
             <Card className="overflow-hidden border-border/60 bg-card/80 shadow-sm backdrop-blur">
-                <CardHeader className="border-b border-border/50 bg-gradient-to-r from-emerald-500/5 via-background to-primary/5">
+                <CardHeader className="border-b border-border/50 bg-linear-to-r from-emerald-500/5 via-background to-primary/5">
                     <CardTitle className="flex items-center gap-3">
                         <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-400">
                             <HeartPulse className="h-5 w-5" />

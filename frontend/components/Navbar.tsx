@@ -272,7 +272,7 @@ export default function Navbar() {
                                         className="h-9 w-9 shrink-0 rounded-full object-cover ring-2 ring-primary/30 shadow-sm transition-transform group-hover:scale-105"
                                     />
                                 ) : (
-                                    <div className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-primary to-primary/70 text-sm font-bold text-primary-foreground shadow-sm shadow-primary/20 transition-transform group-hover:scale-105">
+                                    <div className="flex h-9 w-9 items-center justify-center rounded-full bg-linear-to-br from-primary to-primary/70 text-sm font-bold text-primary-foreground shadow-sm shadow-primary/20 transition-transform group-hover:scale-105">
                                         {initials}
                                     </div>
                                 )}
@@ -397,7 +397,7 @@ export default function Navbar() {
                                         className="h-11 w-11 shrink-0 rounded-full object-cover ring-2 ring-primary/30 shadow-sm"
                                     />
                                 ) : (
-                                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary to-primary/70 font-bold text-primary-foreground shadow-sm shadow-primary/20">
+                                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-linear-to-br from-primary to-primary/70 font-bold text-primary-foreground shadow-sm shadow-primary/20">
                                         {initials || (
                                             <User className="h-5 w-5" />
                                         )}
