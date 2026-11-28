@@ -51,7 +51,7 @@ export default function Vitals() {
   // INITIAL LOADING
   if (loading && vitals.length === 0) {
     return (
-      <main className="min-h-screen bg-gradient-to-b from-primary/[0.03] to-background">
+      <main className="min-h-screen bg-linear-to-b from-primary/3 to-background">
         <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
 
           <div className="mb-8 space-y-3">
@@ -77,7 +77,7 @@ export default function Vitals() {
   }
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-primary/[0.03] via-background to-background">
+    <main className="min-h-screen bg-linear-to-b from-primary/3 via-background to-background">
 
       <div className="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
 

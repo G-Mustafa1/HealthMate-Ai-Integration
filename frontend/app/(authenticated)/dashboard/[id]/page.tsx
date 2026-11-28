@@ -62,7 +62,7 @@ const ReportPage = () => {
 
                     {/* Report Header Card Skeleton */}
                     <Card className="overflow-hidden border-0 shadow-sm">
-                        <div className="bg-gradient-to-r from-primary/10 via-primary/5 to-transparent p-6 sm:p-8">
+                        <div className="bg-linear-to-r from-primary/10 via-primary/5 to-transparent p-6 sm:p-8">
                             <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
                                 <div className="flex gap-4">
                                     <div className="h-14 w-14 shrink-0 animate-pulse rounded-xl bg-primary/20" />
@@ -206,7 +206,7 @@ const ReportPage = () => {
 
                 {/* Report Header */}
                 <Card className="overflow-hidden border-0 shadow-sm">
-                    <div className="bg-gradient-to-r from-primary/10 via-primary/5 to-transparent">
+                    <div className="bg-linear-to-r from-primary/10 via-primary/5 to-transparent">
                         <CardHeader className="p-6 sm:p-8">
                             <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
                                 <div className="flex gap-4">
