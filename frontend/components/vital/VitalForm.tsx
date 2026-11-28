@@ -136,7 +136,7 @@ const VitalForm = () => {
     return (
         <Card className="h-fit overflow-hidden border-border/60 shadow-sm">
 
-            <CardHeader className="border-b border-border/50 bg-gradient-to-r from-primary/5 to-accent/5">
+            <CardHeader className="border-b border-border/50 bg-linear-to-r from-primary/5 to-accent/5">
 
                 <CardTitle className="flex items-center gap-2">
                     <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary">

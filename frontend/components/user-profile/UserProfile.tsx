@@ -55,7 +55,7 @@ const UserProfile = () => {
     // LOADING
     if (loading) {
         return (
-            <main className="min-h-[calc(100vh-4rem)] bg-gradient-to-b from-background via-background to-muted/30 px-4 py-8 sm:px-6 lg:px-8">
+            <main className="min-h-[calc(100vh-4rem)] bg-linear-to-b from-background via-background to-muted/30 px-4 py-8 sm:px-6 lg:px-8">
                 <div className="mx-auto max-w-6xl space-y-6">
 
                     <div className="space-y-3">
@@ -118,9 +118,9 @@ const UserProfile = () => {
     // USER NOT AVAILABLE
     if (!user) {
         return (
-            <main className="flex min-h-[calc(100vh-4rem)] items-center justify-center bg-gradient-to-b from-background to-muted/30 px-4">
+            <main className="flex min-h-[calc(100vh-4rem)] items-center justify-center bg-linear-to-b from-background to-muted/30 px-4">
                 <Card className="w-full max-w-md overflow-hidden border-border/60 shadow-xl">
-                    <div className="h-1 w-full bg-gradient-to-r from-primary to-accent" />
+                    <div className="h-1 w-full bg-linear-to-r from-primary to-accent" />
 
                     <CardContent className="p-8 text-center">
                         <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 text-primary">
@@ -203,7 +203,7 @@ const UserProfile = () => {
             {/* PROFILE HERO */}
 
             <Card className="group relative mb-6 overflow-hidden border-border/60 bg-card/80 shadow-sm backdrop-blur-sm transition-all duration-300 hover:border-primary/20 hover:shadow-lg">
-                <div className="h-1 w-full bg-gradient-to-r from-primary via-primary/70 to-accent" />
+                <div className="h-1 w-full bg-linear-to-r from-primary via-primary/70 to-accent" />
 
                 <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
 
@@ -222,7 +222,7 @@ const UserProfile = () => {
                                         className="h-20 w-20 rounded-2xl object-cover shadow-lg ring-4 ring-background"
                                     />
                                 ) : (
-                                    <div className="flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-primary/70 text-2xl font-bold text-primary-foreground shadow-lg shadow-primary/20 ring-4 ring-background">
+                                    <div className="flex h-20 w-20 items-center justify-center rounded-2xl bg-linear-to-br from-primary to-primary/70 text-2xl font-bold text-primary-foreground shadow-lg shadow-primary/20 ring-4 ring-background">
                                         {initials}
                                     </div>
                                 )}
@@ -296,7 +296,7 @@ const UserProfile = () => {
 
             <Card className="mb-6 overflow-hidden border-border/60 bg-card/80 shadow-sm backdrop-blur-sm">
 
-                <CardHeader className="border-b border-border/50 bg-gradient-to-r from-primary/5 via-background to-accent/5">
+                <CardHeader className="border-b border-border/50 bg-linear-to-r from-primary/5 via-background to-accent/5">
                     <CardTitle className="flex items-center gap-3">
 
                         <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
@@ -382,7 +382,7 @@ const UserProfile = () => {
 
             <Card className="overflow-hidden border-border/60 bg-card/80 shadow-sm backdrop-blur-sm">
 
-                <CardHeader className="border-b border-border/50 bg-gradient-to-r from-emerald-500/5 via-background to-primary/5">
+                <CardHeader className="border-b border-border/50 bg-linear-to-r from-emerald-500/5 via-background to-primary/5">
 
                     <CardTitle className="flex items-center gap-3">
 
@@ -408,7 +408,7 @@ const UserProfile = () => {
                 <CardContent className="p-5 sm:p-6">
 
                     {profile ? (
-                        <div className="group relative overflow-hidden rounded-2xl border border-border/60 bg-gradient-to-br from-red-500/5 via-background to-emerald-500/5 p-5 transition-all duration-300 hover:border-red-500/20 hover:shadow-md sm:p-6">
+                        <div className="group relative overflow-hidden rounded-2xl border border-border/60 bg-linear-to-br from-red-500/5 via-background to-emerald-500/5 p-5 transition-all duration-300 hover:border-red-500/20 hover:shadow-md sm:p-6">
 
                             <div className="relative flex items-center justify-between gap-5">
 
@@ -487,7 +487,7 @@ interface ProfileItemProps {
 
 const ProfileItem = ({ icon, label, value, }: ProfileItemProps) => {
     return (
-        <div className="group rounded-xl border border-border/60 bg-background/70 p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/30 hover:bg-primary/[0.02] hover:shadow-md">
+        <div className="group rounded-xl border border-border/60 bg-background/70 p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/30 hover:bg-primary/2 hover:shadow-md">
 
             <div className="flex items-center gap-3">
 
