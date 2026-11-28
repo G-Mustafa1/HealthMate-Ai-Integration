@@ -36,7 +36,7 @@ export default function RootLayout({
       >
         <ReduxProvider>
           <Toaster position="top-right" reverseOrder={false} />
-          <main className="flex-grow">{children}</main>
+          <main className="grow">{children}</main>
         </ReduxProvider>
       </body>
     </html>

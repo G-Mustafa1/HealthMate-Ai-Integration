@@ -20,7 +20,7 @@ const Hero = () => {
                     {/* LEFT */}
                     <div className="max-w-2xl">
                         {/* Badge */}
-                        <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/[0.06] px-3.5 py-2 text-xs font-semibold text-primary">
+                        <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/6 px-3.5 py-2 text-xs font-semibold text-primary">
                             <span className="relative flex h-2 w-2">
                                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75" />
                                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
@@ -69,7 +69,7 @@ const Hero = () => {
                         <div className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/15 blur-[80px]" />
 
                         {/* Main dashboard */}
-                        <div className="relative rounded-[2rem] border border-border/60 bg-background/80 p-3 shadow-2xl shadow-primary/10 backdrop-blur-xl sm:p-5">
+                        <div className="relative rounded-4xl border border-border/60 bg-background/80 p-3 shadow-2xl shadow-primary/10 backdrop-blur-xl sm:p-5">
                             {/* Top bar */}
                             <div className="flex items-center justify-between rounded-2xl bg-muted/50 px-4 py-3">
                                 <div className="flex items-center gap-3">
@@ -286,7 +286,7 @@ const Hero = () => {
                             </div>
 
                             {/* Roman Urdu */}
-                            <div className="relative overflow-hidden rounded-3xl border border-primary/20 bg-primary/[0.05] p-6">
+                            <div className="relative overflow-hidden rounded-3xl border border-primary/20 bg-primary/5 p-6">
                                 <div className="absolute -right-10 -top-10 h-24 w-24 rounded-full bg-primary/10 blur-2xl" />
 
                                 <div className="relative">
@@ -423,7 +423,7 @@ const Hero = () => {
             {/* CTA */}
 
             <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-                <div className="relative overflow-hidden rounded-[2rem] bg-primary px-6 py-16 text-center text-primary-foreground sm:px-12">
+                <div className="relative overflow-hidden rounded-4xl bg-primary px-6 py-16 text-center text-primary-foreground sm:px-12">
                     {/* Decorative circles */}
                     <div className="pointer-events-none absolute -left-20 -top-20 h-64 w-64 rounded-full bg-white/10 blur-2xl" />
 

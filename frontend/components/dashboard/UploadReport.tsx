@@ -115,7 +115,7 @@ const UploadReport = () => {
                     }`}
                 onClick={handleUploadClick}
             >
-                <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.04] to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-linear-to-br from-primary/4 to-transparent pointer-events-none" />
 
                 <CardHeader>
                     <CardTitle className="flex items-center gap-2.5 text-base sm:text-lg">
@@ -165,7 +165,7 @@ const UploadReport = () => {
 
             {/* Add Vitals Card */}
             <Card className="group relative overflow-hidden transition-all duration-200 hover:border-emerald-500/40 hover:shadow-lg">
-                <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/[0.04] to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-linear-to-br from-emerald-500/4 to-transparent pointer-events-none" />
 
                 <CardHeader>
                     <CardTitle className="flex items-center gap-2.5 text-base sm:text-lg">
